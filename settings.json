@@ -1,0 +1,10 @@
+{
+    "code-runner.runInTerminal": true,
+    "code-runner.executorMap": {
+        "python": "pythonw $fullFileName",
+        "html": "start $fullFileName",
+        "bat": "$fullFileName"
+    },
+    "code-runner.clearPreviousOutput": true,
+    "code-runner.showExecutionMessage": true
+}
